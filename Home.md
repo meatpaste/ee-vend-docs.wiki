@@ -15,5 +15,5 @@
  - Visit the Vend Settings screen, and select the column which holds your item price data.
 
 ### Tags
- - [{exp:vend:cart}](vend cart tag) - display information about the contents of the shopping cart, update/delete content from the cart.
+ - [{exp:vend:cart}](vend-cart-tag) - display information about the contents of the shopping cart, update/delete content from the cart.
  - [{exp:vend:addtocart}](exp-vend-addtocart) - add items to the cart.
