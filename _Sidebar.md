@@ -1,4 +1,4 @@
 #### [[Home]]
 #### Tags
- - [[{exp:vend:cart}]]
- - [[{exp:vend:addtocart}]]
+ - [{exp:vend:cart}](vend-cart-tag)
+ - [{exp:vend:addtocart}](vend-addtocart-tag)
