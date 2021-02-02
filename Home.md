@@ -1,3 +1,5 @@
+# EE Vend Documentation
+
 ### Prerequisites
 
  - ExpressionEngine version 5 and above
