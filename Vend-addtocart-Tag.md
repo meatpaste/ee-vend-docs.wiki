@@ -1,4 +1,12 @@
+## Tag Reference
+**Main tag**
+>``{exp:vend:addtocart return='url'}{/exp:vend:addtocart}``
+
+Inside the tag pair, there should be one or more inputs named with the entry_id of the associated item eg. ``name="cart_qty[1]"``. Submitting the form adds the item/s to the cart with the quantity set to the value of those input/s.
+
 ### Code Sample
+In this example a channel 'products' exists, as does a channel 'skus'. A relationship field connects the SKU entries to the Products.
+
     {exp:channel:entries channel="products"}
     <h1>{title}</h1>
     <table>
