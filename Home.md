@@ -17,6 +17,7 @@
  - Most parameters are prefixed with ``vend_`` to avoid conflicts if you need to nest Vend tags in/out of other tags.
 
 ### Tags
- - [{exp:vend:cart}](vend-cart-tag) - display information about the contents of the shopping cart, update/delete content from the cart.
- - [{exp:vend:addtocart}](vend-addtocart-tag) - add items to the cart.
+ - [{exp:vend:addtocart}](vend-addtocart-tag) - add items to the shopping cart.
+ - [{exp:vend:cart}](vend-cart-tag) - display the shopping cart, update/delete content from the cart.
+ - [{exp:vend:checkout}](vend-checkout-tag) - display the checkout form.
  - [{exp:vend:countries}](vend-countries-tag) - list available countries.
