@@ -1,20 +1,20 @@
 ## Tag Reference
 **Main tag**
->    {exp:vend:cart return='url'}{/exp:vend:cart}
+>``{exp:vend:cart return='url'}{/exp:vend:cart}``
 
 Creates a form tag, ``return='url'`` specifies the URL to return to after updating the cart.
 
 **Total lines in the cart**
->    {vend_total_items}
+>``{vend_total_items}``
 
 **Total quantity of all lines in the cart**
->    {vend_total_qty}
+>``{vend_total_qty}``
 
 **Total value of the items in the cart**
->    {vend_total_price}
+>``{vend_total_price}``
 
 **Loop cart items**
->    {vend_items}{/vend_items}
+>``{vend_items}{/vend_items}``
 
 **Tags available inside the ``vend_items`` loop:**
  - Item entry ID: ``{vend_item_id}``

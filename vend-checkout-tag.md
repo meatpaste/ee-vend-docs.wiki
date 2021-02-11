@@ -1,6 +1,6 @@
 ## Tag Reference
 **Main tag**
->    {exp:vend:checkout}{/exp:vend:checkout}
+>``{exp:vend:checkout}{/exp:vend:checkout}``
 
 Creates a form tag.
 
