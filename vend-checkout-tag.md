@@ -27,7 +27,7 @@ The form requires the following fields which should be self explanatory:
 
 ## Code Sample
 
-<h1>Checkout</h1>
+    <h1>Checkout</h1>
     <h2>Billing Address</h2>
     {exp:vend:checkout}
     Name: <input type="text" name="vend_bill_name" /> <br />
