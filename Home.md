@@ -21,3 +21,4 @@
  - [{exp:vend:cart}](vend-cart-tag) - display the shopping cart, update/delete content from the cart.
  - [{exp:vend:checkout}](vend-checkout-tag) - display the checkout form.
  - [{exp:vend:countries}](vend-countries-tag) - list available countries.
+ - [{exp:vend:order}](vend-order-tag) - display details of an order.

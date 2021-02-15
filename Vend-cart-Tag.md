@@ -18,6 +18,7 @@ Creates a form tag, ``return='url'`` specifies the URL to return to after updati
 
 **Tags available inside the ``vend_items`` loop:**
  - Item entry ID: ``{vend_item_id}``
+ - Item SKU: ``{vend_item_sku}``
  - Item entry title: ``{vend_item_title}``
  - Line quantity: ``{vend_item_qty}``
  - Item unit price: ``{vend_item_price}``

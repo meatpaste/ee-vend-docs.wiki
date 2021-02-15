@@ -1,6 +1,6 @@
 ## Tag Reference
 **Main tag**
->``{exp:vend:addtocart}{/exp:vend:addtocart}``
+>``{exp:vend:addtocart return='url'}{/exp:vend:addtocart}``
 
 Inside the tag pair, there should be one or more inputs named with the entry_id of the associated item eg. ``name="cart_qty[1]"``. Submitting the form adds the item/s to the cart with the quantity set to the value of those input/s.
 
