@@ -3,7 +3,7 @@
 >``{exp:vend:countries}{/exp:vend:countries}``
 
 **Country ID**
->``{vend_country_name}``
+>``{vend_country_id}``
 
 **Country Name**
 >``{vend_country_name}``
