@@ -1,7 +1,15 @@
+
 ### Prerequisites
 
  - ExpressionEngine version 5 and above
- - A channel to hold 'SKU' data, which must have a numeric column holding item price
+ - A grid field to hold 'SKU' data, which must have the following columns (these are the 'Short name' values, enter your own 'Name' to fit your customer/language:
+     - sku_code | text field
+     - title | text field
+     - price | text field (decimal)
+     - tax_exempt | toggle
+     - stock_status | select ('In Stock', 'Awaiting Stock', 'Discontinued')
+     - stock_message | text field
+     - stock_qty | text field (integer)
 
 ### Installation
 
