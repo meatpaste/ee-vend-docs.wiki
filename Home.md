@@ -18,7 +18,7 @@
 /system/user/addons/vend/
 ``
  - Visit the Add-On Manager page (Developer > Add-Ons) and click on 'Install'
- - Visit the Vend Settings screen, and select the column which holds your item price data.
+ - Visit the Vend Settings screen, and select the grid column you have set up as per the prerequisites above.
 
 ### General Notes
 

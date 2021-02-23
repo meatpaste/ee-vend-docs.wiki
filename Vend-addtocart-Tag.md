@@ -2,7 +2,7 @@
 **Main tag**
 >``{exp:vend:addtocart return='url'}{/exp:vend:addtocart}``
 
-Inside the tag pair, there should be one or more inputs named with the entry_id of the associated item eg. ``name="cart_qty[1]"``. Submitting the form adds the item/s to the cart with the quantity set to the value of those input/s.
+Inside the tag pair, there should be one or more inputs named with the row_id of the associated SKU grid field item eg. ``name="cart_qty[1]"``. Submitting the form adds the item/s to the cart with the quantity set to the value of those input/s.
 
 ### Code Sample
 In this example a channel 'products' exists, as does a channel 'skus'. A relationship field connects the SKU entries to the Products.
@@ -14,7 +14,7 @@ In this example a channel 'products' exists, as does a channel 'skus'. A relatio
         <tr>
             {exp:vend:addtocart}
             <td>{skus:title}</td>
-            <td><input type="number" name="vend_qty[{skus:entry_id}]" step="1" value="1"></td>
+            <td><input type="number" name="vend_qty[{skus:row_id}]" step="1" value="1"></td>
             <td><button type="submit">Add to cart</button></td>
             {/exp:vend:addtocart}
         </tr>
