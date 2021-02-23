@@ -22,4 +22,5 @@
  - [{exp:vend:checkout}](vend-checkout-tag) - display the checkout form.
  - [{exp:vend:countries}](vend-countries-tag) - list available countries.
  - [{exp:vend:payment_stripe}](vend-payment_stripe-tag) - submit a payment to the Stripe gateway
+ - [{exp:vend:result_stripe}](vend-result_stripe-tag) - confirm payment outcome from the Stripe gateway
  - [{exp:vend:order}](vend-order-tag) - display details of an order.

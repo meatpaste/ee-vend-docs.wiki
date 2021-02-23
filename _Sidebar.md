@@ -5,4 +5,5 @@
  - [{exp:vend:checkout}](vend-checkout-tag)
  - [{exp:vend:countries}](vend-countries-tag)
  - [{exp:vend:payment_stripe}](vend-payment_stripe-tag)
+ - [{exp:vend:result_stripe}](vend-result_stripe-tag)
  - [{exp:vend:order}](vend-order-tag)
