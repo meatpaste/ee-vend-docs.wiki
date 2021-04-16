@@ -38,6 +38,12 @@ Submit the cart form with a button named 'vend_remove' with a value set to the i
 
 >``<button type="submit" name="vend_remove" value="{vend_item_id}">``
 
+**Empty Cart**
+
+Submit the cart form with a button named 'vend_empty' to clear the contents of the cart.
+
+>``<button type="submit" name="vend_empty">``
+
 ## Code Samples
 ### Cart Summary Example
     {exp:vend:cart}
