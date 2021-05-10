@@ -5,7 +5,7 @@
 Inside the tag pair, there should be one or more inputs named with the row_id of the associated SKU grid field item eg. ``name="cart_qty[1]"``. Submitting the form adds the item/s to the cart with the quantity set to the value of those input/s.
 
 ### Parameters
-``return="URL"`` (optional) address to send the user to after adding the item to the cart.
+``return="URL"`` (optional) address to send the user to after adding the item to the cart. If this parameter is ommitted the user is sent back to the page this tag was placed on.
 
 ### Code Sample
 In this example a channel 'products' exists, as does a channel 'skus'. A relationship field connects the SKU entries to the Products.
