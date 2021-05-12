@@ -2,7 +2,7 @@
 **Main tag**
 >``{exp:vend:order uuid='' member_id=''}{/exp:vend:order}``
 
-Displayes information about an existing order. uuid and member_id parameters are required.
+Displays information about an existing order. uuid and member_id parameters are required.
 
 **Available tags**
 >``{vend_bill_name}``
