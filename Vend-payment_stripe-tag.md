@@ -1,6 +1,6 @@
 ## Tag Reference
 **Main tag**
->``{exp:vend:payment_stripe uuid="" member_id=""}{/exp:vend:payment_stripe}``
+>``{exp:vend:payment_stripe uuid="" member_id="" success_url="" cancel_url=""}{/exp:vend:payment_stripe}``
 
 Creates and stores a payment attempt, and injects Javascript and a HTML button to initiate Stripe checkout
 >``<button type="button" id="vend-checkout-button">Checkout</button>``
