@@ -6,29 +6,51 @@ Displays information about an existing order. uuid and member_id parameters are 
 
 **Available tags**
 >``{vend_bill_name}``
+
 >``{vend_bill_company}``
+
 >``{vend_bill_address1}``
+
 >``{vend_bill_address2}``
+
 >``{vend_bill_address3}``
+
 >``{vend_bill_city}``
+
 >``{vend_bill_county}``
+
 >``{vend_bill_postcode}``
+
 >``{vend_bill_phone}``
+
 >``{vend_bill_country}``
 
+
 >``{vend_ship_name}``
+
 >``{vend_ship_company}``
+
 >``{vend_ship_address1}``
+
 >``{vend_ship_address2}``
+
 >``{vend_ship_address3}``
+
 >``{vend_ship_city}``
+
 >``{vend_ship_county}``
+
 >``{vend_ship_postcode}``
+
 >``{vend_ship_phone}``
+
 >``{vend_ship_country}``
 
+
 >``{vend_total_qty}``
+
 >``{vend_total_price}``
+
 
 **Loop cart items**
 >``{vend_items}{/vend_items}``

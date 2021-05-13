@@ -20,6 +20,10 @@
  - Visit the Add-On Manager page (Developer > Add-Ons) and click on 'Install'
  - Visit the Vend Settings screen, and select the grid column you have set up as per the prerequisites above.
 
+### Email Templates
+
+Add HTML in the Content field, you can use any of the tags from [{exp:vend:order}](vend-order-tag) within the content.
+
 ### General Notes
 
  - Most parameters are prefixed with ``vend_`` to avoid conflicts if you need to nest Vend tags in/out of other tags.

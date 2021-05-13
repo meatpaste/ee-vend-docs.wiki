@@ -17,12 +17,16 @@ Creates a form tag, ``return='url'`` specifies the URL to return to after updati
 >``{vend_items}{/vend_items}``
 
 **Tags available inside the ``vend_items`` loop:**
- - Item entry ID: ``{vend_item_id}``
- - Item SKU: ``{vend_item_sku}``
- - Item entry title: ``{vend_item_title}``
- - Line quantity: ``{vend_item_qty}``
- - Item unit price: ``{vend_item_price}``
- - Line total price: ``{vend_line_price}``
+ - Item Entry ID: ``{vend_item_id}``
+ - SKU Code: ``{vend_item_sku}``
+ - Quantity: ``{vend_item_qty}``
+ - Item Price (Net): ``{vend_item_price}``
+ - Line Price (Net): ``{vend_line_price_net}``
+ - Line Tax: ``{vend_line_tax}``
+ - Line Price (Gross): ``{vend_line_price_gross}``
+ - Item Entry Title: ``{vend_item_entry_title}``
+ - SKU Title: ``{vend_item_sku_title}``
+
 
 ## Manipulating the cart
 
